@@ -1,0 +1,33 @@
+---
+student: "Noah Kim"
+student_id: "31147"
+pronouns: "they/them"
+course_id: "12345"
+module: "PHYS"
+topic: "particle physics"
+delivery: 2.5
+slides: 2.0
+background: 3.0
+content: 2.5
+graded: true
+presenting-date: 2025-10-08
+format:
+  marking-typst: default
+keep-typ: true
+---
+
+- Presentation lacked clear structure at times
+- Needs improvement in slide design and clarity
+- Demonstrated enthusiasm for the topic
+- Some explanations felt rushed or unclear
+- Maintained good eye contact with audience
+- Would benefit from a clearer introduction
+    
+```{r, fig.height=3}
+set.seed(123)
+hist(rnorm(10), main = "random grade distribution")
+```
+
+
+
+
